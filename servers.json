@@ -1,1 +1,21 @@
-
+{
+  "servers": [
+    {
+      "id": "ornek",
+      "name": "Örnek Sunucu",
+      "ip": "play.ornek.com",
+      "description": "Kısa açıklama: survival, ekonomi, claim sistemi.",
+      "icon": "https://raw.githubusercontent.com/emirr-4211/VeloraLauncher/main/assets/icon.png",
+      "versions": ["1.21.1", "1.20.1"],
+      "loader": "Fabric",
+      "mods": [
+        "sodium",
+        { "id": "lithium", "required": false }
+      ],
+      "banned_mods": ["xray", "freecam"],
+      "rules": ["Hile yasak", "Küfür yasak"],
+      "website": "https://google.com",
+      "discord": "https://discord.gg/"
+    }
+  ]
+}
